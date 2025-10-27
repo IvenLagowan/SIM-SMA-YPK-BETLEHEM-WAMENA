@@ -1,0 +1,2 @@
+# SIM-SMA-YPK-BETLEHEM-WAMENA
+Applikasi 
